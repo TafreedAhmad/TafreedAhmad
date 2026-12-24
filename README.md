@@ -18,16 +18,16 @@ I'm a software engineering MSc student at the **University of Calgary** with a B
 
 ### 🔭 What I'm working on
 
-- 🤖 **AI agents that verify their own work.** [issue-agent](https://github.com/TafreedAhmad/issue-agent) reads a GitHub issue, finds the bug and only suggests a fix once the tests prove it.
-- 🥽 **AR and embodied agents** at the Human-X Interaction Lab, studying how in-car agents and AR cues help learner drivers.
-- 🎓 **Teaching** software engineering as a TA for SENG 513, SENG 438 and ENSF 480.
+-  **AI agents that verify their own work.** [issue-agent](https://github.com/TafreedAhmad/issue-agent) reads a GitHub issue, finds the bug and only suggests a fix once the tests prove it.
+-  **AR and embodied agents** at the Human-X Interaction Lab, studying how in-car agents and AR cues help learner drivers.
+-  **Teaching** software engineering as a TA for SENG 513, SENG 438 and ENSF 480.
 
 ### ⚡ Highlights
 
-- 📦 Published an MCP server on **PyPI** and the **official MCP registry**: `pip install issue-agent-mcp`
-- 🧪 Agent evaluation harness: **12 of 15** planted bugs fixed, every fix tested in a locked-down Docker sandbox
-- 📄 **5 papers** published or under review, at ACM SUI, IEEE ISMAR and ACM CHI (under review)
-- 🌊 Physics-informed ML that predicts airflow in seconds instead of hours, with **14x** lower error than the baseline
+-  Published an MCP server on **PyPI** and the **official MCP registry**: `pip install issue-agent-mcp`
+-  Agent evaluation harness: **12 of 15** planted bugs fixed, every fix tested in a locked-down Docker sandbox
+-  **5 papers** published or under review, at ACM SUI, IEEE ISMAR and ACM CHI (under review)
+-  Physics-informed ML that predicts airflow in seconds instead of hours, with **14x** lower error than the baseline
 
 ### 🛠️ Tech stack
 
